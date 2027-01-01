@@ -11,3 +11,5 @@ A menu-based Python program to manage student marks.
 
 ## How to run
 python student_marks_manager.py
+
+- Uses unique roll numbers, so two students can have the same name
